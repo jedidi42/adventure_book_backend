@@ -1,0 +1,129 @@
+{
+  "title": "Hogwarts Moonlit Mischief",
+  "author": "Adventure Team",
+  "difficulty": "MEDIUM",
+  "type": "FANTASY",
+  "sections": [
+    {
+      "id": "1",
+      "text": "It's past curfew at Hogwarts and your Marauder-style map glows with secret passages. You hear footsteps in the corridor.",
+      "type": "BEGIN",
+      "options": [
+        {
+          "description": "Dash into the nearest classroom and hide",
+          "gotoId": "2"
+        },
+        {
+          "description": "Slip into a hidden passage behind the tapestry",
+          "gotoId": "3"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "text": "You duck behind a suit of armor, but it sneezes loudly. A stern professor approaches.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Pretend you were sleepwalking and offer to help tidy up",
+          "gotoId": "4"
+        },
+        {
+          "description": "Whisper a charm to dim the torches and escape",
+          "gotoId": "5",
+          "consequence": {
+            "type": "LOSE_HEALTH",
+            "value": "2",
+            "text": "The spell backfires slightly, singeing your sleeve."
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "text": "The passage leads to a cozy nook filled with chocolate frog cards. One card glows faintly.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Pick up the glowing card",
+          "gotoId": "6"
+        },
+        {
+          "description": "Ignore it and continue down the passage",
+          "gotoId": "7"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "text": "The professor smiles and assigns you to catalog enchanted quills. You work quickly and earn a small reward.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Accept a calming tea and head back to your dorm",
+          "gotoId": "8",
+          "consequence": {
+            "type": "GAIN_HEALTH",
+            "value": "3",
+            "text": "The tea relaxes you and you feel refreshed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "text": "You sprint through the darkness and tumble into the astronomy tower, where a friendly ghost waits.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Ask the ghost for a shortcut to the dorm",
+          "gotoId": "8"
+        },
+        {
+          "description": "Challenge the ghost to a floating chess match",
+          "gotoId": "9"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "text": "The card reveals a secret: a stash of sweets hidden in the library.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Sneak into the library for the stash",
+          "gotoId": "9"
+        },
+        {
+          "description": "Decide it's too risky and head to the dorm",
+          "gotoId": "8"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "text": "You emerge near the Great Hall and spot a house elf polishing trophies.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Offer to help and learn a hidden route",
+          "gotoId": "8"
+        },
+        {
+          "description": "Tiptoe past and reach the courtyard",
+          "gotoId": "9"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "text": "You safely return to your dorm with a story to tell. Mischief managed!",
+      "type": "END"
+    },
+    {
+      "id": "9",
+      "text": "The late-night adventure leads to a detour, but you gain new friends and a pocketful of sweets.",
+      "type": "END"
+    }
+  ]
+}

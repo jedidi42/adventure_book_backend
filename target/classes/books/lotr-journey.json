@@ -1,0 +1,113 @@
+{
+  "title": "Middle-earth Moonrise Trek",
+  "author": "Adventure Team",
+  "difficulty": "HARD",
+  "type": "FANTASY",
+  "sections": [
+    {
+      "id": "1",
+      "text": "You stand at the edge of the Shire with a pack of lembas, a map, and a suspiciously heavy ring-shaped trinket.",
+      "type": "BEGIN",
+      "options": [
+        {
+          "description": "Take the quiet road through the Old Forest",
+          "gotoId": "2"
+        },
+        {
+          "description": "Head to Bree for news and allies",
+          "gotoId": "3"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "text": "The trees whisper and the path shifts. A merry traveler offers to guide you for a song.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Sing boldly and accept the guidance",
+          "gotoId": "4",
+          "consequence": {
+            "type": "GAIN_HEALTH",
+            "value": "2",
+            "text": "Your spirits lift as the path clears."
+          }
+        },
+        {
+          "description": "Refuse and push onward alone",
+          "gotoId": "5",
+          "consequence": {
+            "type": "LOSE_HEALTH",
+            "value": "3",
+            "text": "Thorns and brambles slow your progress."
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "text": "At Bree, a hooded ranger watches from the shadows of the inn.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Trust the ranger and accept his escort",
+          "gotoId": "4"
+        },
+        {
+          "description": "Leave quietly at dawn to avoid attention",
+          "gotoId": "5"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "text": "You reach a quiet hill where an ancient watchtower stands. A distant glow hints at danger ahead.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Climb the tower to scout the road",
+          "gotoId": "6"
+        },
+        {
+          "description": "Stay low and make camp for the night",
+          "gotoId": "7",
+          "consequence": {
+            "type": "GAIN_HEALTH",
+            "value": "3",
+            "text": "The rest restores your strength."
+          }
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "text": "A pack of orc scouts appears on the ridge. You must act quickly.",
+      "type": "NODE",
+      "options": [
+        {
+          "description": "Hide under the roots of an old tree",
+          "gotoId": "7"
+        },
+        {
+          "description": "Dash across the ridge and hope to outrun them",
+          "gotoId": "6",
+          "consequence": {
+            "type": "LOSE_HEALTH",
+            "value": "4",
+            "text": "You escape, but not without a few bruises."
+          }
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "text": "From the high ground you spot a safe path and the lights of a friendly refuge.",
+      "type": "END"
+    },
+    {
+      "id": "7",
+      "text": "You survive the night and find a hidden valley at dawn. The road ahead looks safer now.",
+      "type": "END"
+    }
+  ]
+}
